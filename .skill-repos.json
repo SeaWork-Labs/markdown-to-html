@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "本工具可将 Markdown 文件转换为干净、符合标准的 HTML，用于网站、文档或静态站点生成器。它支持 CLI 和 Node.js 工作流、GitHub Flavored Markdown（GFM）、CommonMark 及常见 Markdown 变体，并可与 Jekyll 或 Hugo 等模板系统集成，产出可直接部署的 HTML。"
+}
